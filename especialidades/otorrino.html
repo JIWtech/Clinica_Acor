@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Otorrinolaringologia | Clínica Acor</title>
+    <meta name="description" content="Saiba mais sobre Otorrinolaringologia na Clínica Acor. Agende sua consulta ou exame com nossos especialistas no centro de São Paulo.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="../style.css">
+    
+    <style>
+        .subpage-hero {
+            background-color: var(--primary-color);
+            color: var(--bg-white);
+            padding: 120px 0 60px 0;
+            text-align: center;
+            border-bottom: 2px solid var(--accent-color);
+        }
+        .subpage-hero h1 {
+            color: var(--bg-white);
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+        }
+        .subpage-hero .breadcrumbs {
+            font-size: 0.9rem;
+            color: var(--accent-color);
+        }
+        .subpage-hero .breadcrumbs a {
+            color: var(--bg-white);
+            margin: 0 5px;
+        }
+        .subpage-content-wrapper {
+            padding: 80px 0;
+        }
+        .subpage-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 50px;
+            align-items: start;
+        }
+        .article-body p {
+            margin-bottom: 20px;
+            color: var(--text-color);
+            font-size: 1.05rem;
+            line-height: 1.8;
+        }
+        .article-body h2 {
+            font-size: 1.8rem;
+            margin: 30px 0 15px 0;
+            color: var(--primary-color);
+        }
+        .subpage-sidebar {
+            position: sticky;
+            top: 140px;
+            background-color: var(--bg-light);
+            border: 1px solid var(--border-color);
+            padding: 30px;
+            border-radius: 8px;
+            border-top: 4px solid var(--accent-color);
+        }
+        .subpage-sidebar h3 {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+        }
+        .subpage-illustration {
+            width: 100%;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            box-shadow: var(--shadow-sm);
+            object-fit: cover;
+            max-height: 350px;
+        }
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-weight: 600;
+            color: var(--accent-color);
+            margin-bottom: 20px;
+        }
+        .back-link:hover {
+            color: var(--accent-dark);
+        }
+        @media (max-width: 992px) {
+            .subpage-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            .subpage-sidebar {
+                position: static;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="main-header">
+        <!-- Top Contact & Socials Bar -->
+        <div class="top-bar">
+            <div class="top-bar-container container">
+                <div class="top-bar-contact">
+                    <span><i class="fa-solid fa-phone"></i> (11) 5094-0300 / (11) 3214-4109</span>
+                    <span class="separator">|</span>
+                    <span><i class="fa-brands fa-whatsapp"></i> (11) 3237-1201</span>
+                    <span class="separator">|</span>
+                    <span><i class="fa-solid fa-clock"></i> Seg-Sex: 7h30 às 17h30 | Sáb: 8h às 12h</span>
+                </div>
+                <div class="top-bar-socials">
+                    <a href="https://web.facebook.com/clinicaacor" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/clinicamedicaacor/" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="header-container">
+            <a href="../index.html" class="logo-link">
+                <img src="../assets/images/clinica-acor-branco.png" alt="Clínica Acor Logo" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                <span class="text-logo" style="display:none;">CLÍNICA <span>ACOR</span></span>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="../index.html" class="nav-item">Início</a></li>
+                    <li class="dropdown">
+                        <a href="../index.html#especialidades" class="nav-item dropdown-toggle active">Especialidades <i class="fa-solid fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="alergologista.html">Alergologista</a></li>
+                            <li><a href="cardiologista.html">Cardiologista</a></li>
+                            <li><a href="cirurgiao-vascular.html">Cirurgião Vascular</a></li>
+                            <li><a href="clinico-geral.html">Clínico Geral</a></li>
+                            <li><a href="dermatologista.html">Dermatologista</a></li>
+                            <li><a href="endocrinologista.html">Endocrinologista</a></li>
+                            <li><a href="ginecologista.html">Ginecologista</a></li>
+                            <li><a href="neurologista.html">Neurologista</a></li>
+                            <li><a href="otorrino.html">Otorrino</a></li>
+                            <li><a href="psiquiatria.html">Psiquiatra</a></li>
+                            <li><a href="urologista.html">Urologista</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="../index.html#estetica" class="nav-item dropdown-toggle">Exames &amp; Estética <i class="fa-solid fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="../exames/bioimpedancia.html">Bioimpedância</a></li>
+                            <li><a href="../exames/estetica-facial.html">Estética Facial</a></li>
+                            <li><a href="../exames/diu-hormonal.html">DIU – Hormonal</a></li>
+                            <li><a href="../exames/diu-nao-hormonal.html">DIU – Não Hormonal</a></li>
+                            <li><a href="../exames/doppler-de-membros-inferiores.html">Doppler</a></li>
+                            <li><a href="../exames/escleroterapia.html">Escleroterapia</a></li>
+                            <li><a href="../exames/exerese.html">Exérese</a></li>
+                            <li><a href="../exames/fraxx.html">Fraxx</a></li>
+                            <li><a href="../exames/fraxx-dermatologia.html">Fraxx Dermatologia</a></li>
+                            <li><a href="../exames/fraxx-ginecologia.html">Fraxx Ginecologia</a></li>
+                            <li><a href="../exames/holter.html">Holter</a></li>
+                            <li><a href="../exames/mapa.html">MAPA</a></li>
+                            <li><a href="../exames/mesoterapia-capilar.html">Mesoterapia Capilar</a></li>
+                            <li><a href="../exames/mesoterapia-corporal.html">Mesoterapia Corporal</a></li>
+                            <li><a href="../exames/papanicolau.html">Papanicolau</a></li>
+                            <li><a href="../exames/preenchimento-facial.html">Preenchimento Facial</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="../index.html#convenios" class="nav-item">Convênios</a></li>
+                    <li><a href="../index.html#localizacao" class="nav-item">Contato</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-cta">
+                <a href="javascript:void(0)" class="btn btn-primary trigger-schedule">Fale Conosco</a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Abrir Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Subpage Hero -->
+    <section class="subpage-hero">
+        <div class="container">
+            <h1>Otorrinolaringologia</h1>
+            <div class="breadcrumbs">
+                <a href="../index.html">Início</a> &gt; <span>Especialidades</span> &gt; <span>Otorrinolaringologia</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Subpage Content -->
+    <section class="subpage-content-wrapper">
+        <div class="container">
+            <a href="../index.html#especialidades" class="back-link"><i class="fa-solid fa-arrow-left"></i> Voltar para Início</a>
+            
+            <div class="subpage-grid">
+                <div class="article-body">
+                    <p>Popularmente conhecido como otorrino, o otorrinolaringologista é o médico especializado no diagnóstico e tratamento, clínico e cirúrgico, das doenças dos ouvidos, nariz, garganta, laringe e pescoço.</p><p>Popularmente conhecido como otorrino, o otorrinolaringologista é o médico especializado no diagnóstico e tratamento, clínico e cirúrgico, das doenças dos ouvidos, nariz, garganta, laringe e pescoço.</p><p>Um médico da otorrinolaringologia deve ser consultado quando um paciente apresenta dores e incômodos como: dores de cabeça, dor na face, dor de ouvido, dor de garganta, coriza intensa, febre, amígdalas aumentadas, rouquidão, dor ou incômodo para engolir, tontura, zumbidos no ouvido, roncos altos e a otorréia, que é quando há uma secreção saindo do ouvido.</p><p>Essa especialidade médica é capaz de promover um diagnóstico assertivo e indicar o tratamento adequado ao caso.</p><p>De uma forma geral, a consulta otorrinolaringológica não difere, inicialmente, de uma consulta clínica.</p><p>Os principais pontos do problema em questão são ouvidos e discutidos, buscando os assuntos mais relevantes e relacionando-os (ou não) às queixas e ao que precisamos avaliar.</p><p>Os tratamentos que são de responsabilidade do otorrinolaringologista estão ligados a doenças que afetem o nariz, os seios paranasais, os ouvidos, a faringe e a laringe.</p><p>No sistema auditivo, o otorrino também é responsável por cuidar de doenças que afetem o equilíbrio do paciente, como aquelas com sintomas como tonturas e vertigens.</p><p>Dentre os principais sintomas e doenças cuja análise e tratamento são de responsabilidade do otorrinolaringologista, podemos destacar:</p><h2>• Rinite: irritação e inflamação das cavidades nasais;</h2><h2>• Sinusite: irritação e inflamação dos sinos nasais;</h2><p>• Desvio do septo nasal: distúrbio na parede de cartilagem entre as narinas. Pode ser congênito ou resultante de processos inflamatórios ou infecciosos, podendo causar interferências na função respiratória;</p><p>• Polipose nasal: formações polipoides (tumores benignos) detectadas nas cavidades nasais e nos seios paranasais. Ocorre como resultado de processo inflamatório crônico da mucosa nasal;</p><p>• Apneia: relaxamento dos músculos da garganta e fechamento das vias respiratórias, impedindo a respiração adequada do paciente;</p><p>• Surdez: sendo a perda auditiva parcial ou total, além de zumbidos;</p><p>• Otites: infecção do ouvido médio, podendo resultar em inflamações e acúmulo de secreção na região;</p><p>• Amidalite: infecção das amígdalas, tecido atrás da garganta. Pode causar febre, dor de garganta e inchaços na região do pescoço;</p><p>• Faringite: infecção bacteriana ou viral na parte posterior da garganta;</p><p>• Paralisia facial: perda de movimento nos músculos da face por conta de problemas nos nervos;</p><p>• Dificuldade para engolir: sintoma que pode estar ligado a doenças que afetem garganta e pescoço;</p><p>• Alterações nas pregas vocais: nódulos ou calos, geralmente identificados pelo sintoma da rouquidão, podendo indicar problemas relacionados;</p><p>• Labirintite e distúrbios do labirinto: podendo causar sintomas de tontura, náuseas, zumbidos no ouvido e, até mesmo, diminuição na audição;</p><p>• Outras situações: envolvendo câncer nas cordas vocais, câncer da laringe, pólipos nasais, distúrbios do sono, perfuração do tímpano, tumores cervicais benignos e malignos, dentre outras;</p><p>Como é possível perceber, existem sintomas que podem vir a evoluir para quadros mais críticos e se tornarem doenças que exijam a atenção especializada do otorrino.</p><p>Por outro lado, existem sintomas mais comuns e menos sérios, que são facilmente controlados. Um resfriado, por exemplo, causa inflamações na garganta e nas mucosas.</p><p>Apesar disso, raramente trata-se de um quadro que evolua para uma pneumonia ou algo mais grave.</p><p>Se gostou desse conteúdo, leia também sobre o exame de Nasofibrolaringoscopia, uma análise fundamental para reconhecer algumas doenças de vias aéreas superiores: nariz, faringe e laringe. Clique AQUI.Para agendar a sua consulta, entre em contato com a Clínica Acor através do botão abaixo.</p>
+                </div>
+                
+                <div class="subpage-sidebar">
+                    <img src="../assets/images/Otorrinolaringologista-consulta-500-500.jpg" alt="Otorrinolaringologia" class="subpage-illustration" onerror="this.src='../assets/images/especialistas.jpg'">
+                    <h3>Atendimento Especializado</h3>
+                    <p style="margin-bottom: 20px; font-size: 0.95rem; color: var(--text-muted);">Oferecemos consultas agendadas com hora marcada, médicos qualificados e acompanhamento humanizado na República, centro de São Paulo.</p>
+                    <a href="javascript:void(0)" class="btn btn-accent btn-block trigger-schedule"><i class="fa-solid fa-calendar-check"></i> Agendar Consulta</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container text-center">
+            <div class="footer-socials" style="margin-bottom: 20px;">
+                <a href="https://web.facebook.com/clinicaacor" target="_blank" aria-label="Facebook" style="margin: 0 10px; font-size: 1.5rem; color: rgba(255,255,255,0.75);"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://www.instagram.com/clinicamedicaacor/" target="_blank" aria-label="Instagram" style="margin: 0 10px; font-size: 1.5rem; color: rgba(255,255,255,0.75);"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+            <p>&copy; 2026 Clínica Acor. Todos os direitos reservados. | CNPJ: 20.110.331/0001-91</p>
+            <p class="footer-subtext">Rua Dom José de Barros, 79 - República - São Paulo/SP</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://api.whatsapp.com/send?phone=5511966062962&text=Vi%20no%20Site" class="floating-whatsapp" target="_blank" aria-label="Fale conosco pelo WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">Fale Conosco!</span>
+    </a>
+
+    <!-- Scripts -->
+    <script src="../js/schedule.js"></script>
+    <script>
+        // Navigation toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const navMenu = document.getElementById('navMenu');
+        
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        // Mobile dropdown toggles and navigation clicks
+        document.querySelectorAll('.nav-list a').forEach(link => {
+            link.addEventListener('click', (e) => {
+                const isMobile = window.innerWidth <= 768;
+                
+                if (isMobile && link.classList.contains('dropdown-toggle')) {
+                    e.preventDefault();
+                    link.parentElement.classList.toggle('active');
+                    return;
+                }
+                
+                if (isMobile) {
+                    menuToggle.classList.remove('active');
+                    navMenu.classList.remove('active');
+                    document.querySelectorAll('.dropdown.active').forEach(dropdown => {
+                        dropdown.classList.remove('active');
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

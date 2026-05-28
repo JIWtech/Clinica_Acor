@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa | Clínica Acor</title>
+    <meta name="description" content="Saiba mais sobre Mapa na Clínica Acor. Agende sua consulta ou exame com nossos especialistas no centro de São Paulo.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="../style.css">
+    
+    <style>
+        .subpage-hero {
+            background-color: var(--primary-color);
+            color: var(--bg-white);
+            padding: 120px 0 60px 0;
+            text-align: center;
+            border-bottom: 2px solid var(--accent-color);
+        }
+        .subpage-hero h1 {
+            color: var(--bg-white);
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+        }
+        .subpage-hero .breadcrumbs {
+            font-size: 0.9rem;
+            color: var(--accent-color);
+        }
+        .subpage-hero .breadcrumbs a {
+            color: var(--bg-white);
+            margin: 0 5px;
+        }
+        .subpage-content-wrapper {
+            padding: 80px 0;
+        }
+        .subpage-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 50px;
+            align-items: start;
+        }
+        .article-body p {
+            margin-bottom: 20px;
+            color: var(--text-color);
+            font-size: 1.05rem;
+            line-height: 1.8;
+        }
+        .article-body h2 {
+            font-size: 1.8rem;
+            margin: 30px 0 15px 0;
+            color: var(--primary-color);
+        }
+        .subpage-sidebar {
+            position: sticky;
+            top: 140px;
+            background-color: var(--bg-light);
+            border: 1px solid var(--border-color);
+            padding: 30px;
+            border-radius: 8px;
+            border-top: 4px solid var(--accent-color);
+        }
+        .subpage-sidebar h3 {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+        }
+        .subpage-illustration {
+            width: 100%;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            box-shadow: var(--shadow-sm);
+            object-fit: cover;
+            max-height: 350px;
+        }
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-weight: 600;
+            color: var(--accent-color);
+            margin-bottom: 20px;
+        }
+        .back-link:hover {
+            color: var(--accent-dark);
+        }
+        @media (max-width: 992px) {
+            .subpage-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            .subpage-sidebar {
+                position: static;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="main-header">
+        <!-- Top Contact & Socials Bar -->
+        <div class="top-bar">
+            <div class="top-bar-container container">
+                <div class="top-bar-contact">
+                    <span><i class="fa-solid fa-phone"></i> (11) 5094-0300 / (11) 3214-4109</span>
+                    <span class="separator">|</span>
+                    <span><i class="fa-brands fa-whatsapp"></i> (11) 3237-1201</span>
+                    <span class="separator">|</span>
+                    <span><i class="fa-solid fa-clock"></i> Seg-Sex: 7h30 às 17h30 | Sáb: 8h às 12h</span>
+                </div>
+                <div class="top-bar-socials">
+                    <a href="https://web.facebook.com/clinicaacor" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/clinicamedicaacor/" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="header-container">
+            <a href="../index.html" class="logo-link">
+                <img src="../assets/images/clinica-acor-branco.png" alt="Clínica Acor Logo" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                <span class="text-logo" style="display:none;">CLÍNICA <span>ACOR</span></span>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="../index.html" class="nav-item">Início</a></li>
+                    <li class="dropdown">
+                        <a href="../index.html#especialidades" class="nav-item dropdown-toggle active">Especialidades <i class="fa-solid fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="alergologista.html">Alergologista</a></li>
+                            <li><a href="cardiologista.html">Cardiologista</a></li>
+                            <li><a href="cirurgiao-vascular.html">Cirurgião Vascular</a></li>
+                            <li><a href="clinico-geral.html">Clínico Geral</a></li>
+                            <li><a href="dermatologista.html">Dermatologista</a></li>
+                            <li><a href="endocrinologista.html">Endocrinologista</a></li>
+                            <li><a href="ginecologista.html">Ginecologista</a></li>
+                            <li><a href="neurologista.html">Neurologista</a></li>
+                            <li><a href="otorrino.html">Otorrino</a></li>
+                            <li><a href="psiquiatria.html">Psiquiatra</a></li>
+                            <li><a href="urologista.html">Urologista</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="../index.html#estetica" class="nav-item dropdown-toggle">Exames &amp; Estética <i class="fa-solid fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="bioimpedancia.html">Bioimpedância</a></li>
+                            <li><a href="estetica-facial.html">Estética Facial</a></li>
+                            <li><a href="diu-hormonal.html">DIU – Hormonal</a></li>
+                            <li><a href="diu-nao-hormonal.html">DIU – Não Hormonal</a></li>
+                            <li><a href="doppler-de-membros-inferiores.html">Doppler</a></li>
+                            <li><a href="escleroterapia.html">Escleroterapia</a></li>
+                            <li><a href="exerese.html">Exérese</a></li>
+                            <li><a href="fraxx.html">Fraxx</a></li>
+                            <li><a href="fraxx-dermatologia.html">Fraxx Dermatologia</a></li>
+                            <li><a href="fraxx-ginecologia.html">Fraxx Ginecologia</a></li>
+                            <li><a href="holter.html">Holter</a></li>
+                            <li><a href="mapa.html">MAPA</a></li>
+                            <li><a href="mesoterapia-capilar.html">Mesoterapia Capilar</a></li>
+                            <li><a href="mesoterapia-corporal.html">Mesoterapia Corporal</a></li>
+                            <li><a href="papanicolau.html">Papanicolau</a></li>
+                            <li><a href="preenchimento-facial.html">Preenchimento Facial</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="../index.html#convenios" class="nav-item">Convênios</a></li>
+                    <li><a href="../index.html#localizacao" class="nav-item">Contato</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-cta">
+                <a href="javascript:void(0)" class="btn btn-primary trigger-schedule">Fale Conosco</a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Abrir Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Subpage Hero -->
+    <section class="subpage-hero">
+        <div class="container">
+            <h1>Mapa</h1>
+            <div class="breadcrumbs">
+                <a href="../index.html">Início</a> &gt; <span>Exames</span> &gt; <span>Mapa</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Subpage Content -->
+    <section class="subpage-content-wrapper">
+        <div class="container">
+            <a href="../index.html#especialidades" class="back-link"><i class="fa-solid fa-arrow-left"></i> Voltar para Início</a>
+            
+            <div class="subpage-grid">
+                <div class="article-body">
+                    <h2>O que é, quando fazer, quem solicita, qual a finalidade?</h2><p>Fique por dentro a respeito do exame Holter, o que é, quando fazer e qual a finalidade.</p><p>Você que acompanha a Clínica Acor já deve saber que a hipertensão é uma doença silenciosa e a maioria das pessoas passa anos com níveis elevados de pressão sem saber.</p><p>Por isso, hoje vamos falar de um exame muito importante que pode evitar um AVC, que é o rompimento ou a oclusão de uma artéria importante e no coração ajuda a evitar o infarto agudo ou o crescimento do coração.</p><p>O MAPA - Monitorização Ambulatorial da Pressão Arterial é um exame que permite o registro indireto e intermitente da pressão arterial durante 24 horas, enquanto o paciente realiza suas atividades habituais e também durante o sono.</p><p>Um aparelho composto por um pequeno monitor que fica conectado a uma braçadeira por meio de um manguito é acoplado à cintura e ao braço do paciente para medir a pressão arterial.</p><p>Geralmente, o aparelho mede a pressão a cada 30 minutos e ao final do exame o médico poderá visualizar um relatório com todas as medidas feitas durante 24 horas.</p><p>Manejo da hipertensão durante a gravidez.</p><p>Avaliação de hipertensão episódica.</p><p>Avaliação da hipertensão em idosos.</p><p>Avaliação da eficácia anti-hipertensiva.</p><p>Diagnóstico de pré-hipertensão sem lesões de órgãos-alvo.</p><p>Identificação de hipertensão no sono ou ausência de descenso no sono.</p><p>Acompanhar se a pressão arterial não reduz muito durante o dia ou a noite em cardiopatas que usam medicação para a pressão.</p><p>Normalmente o MAPA é indicado por um clinico geral ou cardiologista, para fazer o diagnóstico de hipertensão arterial sistêmica ou para avaliar se um determinado tratamento medicamentoso para pressão alta está sendo eficaz.</p><p>Resumindo, o exame deve ser feito quando se deseja estudar com mais profundidade a pressão arterial ou quando, por qualquer motivo, se suspeita que a pressão medida no consultório médico não seja a mesma que ocorre em outros momentos da vida do paciente.</p><p>Em alguns casos, também pode ser recomendado por um clínico geral se ele perceber alguma alteração na pressão arterial do paciente durante a consulta médica.</p><h2>O que não pode fazer durante o exame?</h2><p>Quando um paciente estiver realizando o exame, pode fazer as suas atividades diárias normais, no entanto, alguns cuidados importantes devem ser seguidos, como:</p><h2>- Evitar que o tubo da braçadeira fique torcido ou dobrado;</h2><h2>- Não fazer exercícios físicos pesados;</h2><p>- Não desinsuflar o manguito manualmente.</p><p>Como o exame dura 24 horas, o paciente irá dormir com o aparelho e não deve deitar em cima da braçadeira e o monitor pode ser colocado embaixo do travesseiro.</p><p>Além disso, também é importante que, caso a pessoa tome algum remédio, anote no diário ou caderno, o nome do medicamento e o horário em que o ingeriu, para depois mostrar ao médico.</p><p>O exame MAPA deve ser feito, de preferência, nos dias em que a pessoa irá realizar as atividades habituais do dia-a-dia para que seja possível avaliar como a pressão arterial se comporta durante 24 horas.</p><p>Não é permitido tomar banho durante a realização do exame, pelo risco de molhar e danificar o aparelho.</p><p>Ao paciente com hipertensão arterial sistêmica é recomendado fazer esse exame todo ano.</p><p>Pouca gente sabe, mas a pressão arterial no ser humano tem um comportamento diferente durante o dia e durante a noite.</p><p>O MAPA é um exame que permite o registro indireto e intermitente da pressão arterial durante 24 horas, enquanto o paciente realiza suas atividades habituais e também durante o sono.</p><p>Aproveitando que você chegou até aqui, conheça também o exame Holter que ajuda no diagnóstico de arritmias cardíacas durante 24 horas.</p><p>Saiba “4 dicas para reduzir os riscos de doença cardíaca” que nossos cardiologistas recomendam, acesse:</p><p>Fique por dentro a respeito do exame Holter, o que é, quando fazer e qual a finalidade.</p>
+                </div>
+                
+                <div class="subpage-sidebar">
+                    <img src="../assets/images/Check-Up-Medico-1024x683.jpg" alt="Mapa" class="subpage-illustration" onerror="this.src='../assets/images/especialistas.jpg'">
+                    <h3>Atendimento Especializado</h3>
+                    <p style="margin-bottom: 20px; font-size: 0.95rem; color: var(--text-muted);">Oferecemos consultas agendadas com hora marcada, médicos qualificados e acompanhamento humanizado na República, centro de São Paulo.</p>
+                    <a href="javascript:void(0)" class="btn btn-accent btn-block trigger-schedule"><i class="fa-solid fa-calendar-check"></i> Agendar Consulta</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container text-center">
+            <div class="footer-socials" style="margin-bottom: 20px;">
+                <a href="https://web.facebook.com/clinicaacor" target="_blank" aria-label="Facebook" style="margin: 0 10px; font-size: 1.5rem; color: rgba(255,255,255,0.75);"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://www.instagram.com/clinicamedicaacor/" target="_blank" aria-label="Instagram" style="margin: 0 10px; font-size: 1.5rem; color: rgba(255,255,255,0.75);"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+            <p>&copy; 2026 Clínica Acor. Todos os direitos reservados. | CNPJ: 20.110.331/0001-91</p>
+            <p class="footer-subtext">Rua Dom José de Barros, 79 - República - São Paulo/SP</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://api.whatsapp.com/send?phone=5511966062962&text=Vi%20no%20Site" class="floating-whatsapp" target="_blank" aria-label="Fale conosco pelo WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">Fale Conosco!</span>
+    </a>
+
+    <!-- Scripts -->
+    <script src="../js/schedule.js"></script>
+    <script>
+        // Navigation toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const navMenu = document.getElementById('navMenu');
+        
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        // Mobile dropdown toggles and navigation clicks
+        document.querySelectorAll('.nav-list a').forEach(link => {
+            link.addEventListener('click', (e) => {
+                const isMobile = window.innerWidth <= 768;
+                
+                if (isMobile && link.classList.contains('dropdown-toggle')) {
+                    e.preventDefault();
+                    link.parentElement.classList.toggle('active');
+                    return;
+                }
+                
+                if (isMobile) {
+                    menuToggle.classList.remove('active');
+                    navMenu.classList.remove('active');
+                    document.querySelectorAll('.dropdown.active').forEach(dropdown => {
+                        dropdown.classList.remove('active');
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

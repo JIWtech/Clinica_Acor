@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preenchimento Facial &amp; Botox | Clínica Acor</title>
+    <meta name="description" content="Saiba mais sobre Preenchimento Facial &amp; Botox na Clínica Acor. Agende sua consulta ou exame com nossos especialistas no centro de São Paulo.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="../style.css">
+    
+    <style>
+        .subpage-hero {
+            background-color: var(--primary-color);
+            color: var(--bg-white);
+            padding: 120px 0 60px 0;
+            text-align: center;
+            border-bottom: 2px solid var(--accent-color);
+        }
+        .subpage-hero h1 {
+            color: var(--bg-white);
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+        }
+        .subpage-hero .breadcrumbs {
+            font-size: 0.9rem;
+            color: var(--accent-color);
+        }
+        .subpage-hero .breadcrumbs a {
+            color: var(--bg-white);
+            margin: 0 5px;
+        }
+        .subpage-content-wrapper {
+            padding: 80px 0;
+        }
+        .subpage-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 50px;
+            align-items: start;
+        }
+        .article-body p {
+            margin-bottom: 20px;
+            color: var(--text-color);
+            font-size: 1.05rem;
+            line-height: 1.8;
+        }
+        .article-body h2 {
+            font-size: 1.8rem;
+            margin: 30px 0 15px 0;
+            color: var(--primary-color);
+        }
+        .subpage-sidebar {
+            position: sticky;
+            top: 140px;
+            background-color: var(--bg-light);
+            border: 1px solid var(--border-color);
+            padding: 30px;
+            border-radius: 8px;
+            border-top: 4px solid var(--accent-color);
+        }
+        .subpage-sidebar h3 {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+        }
+        .subpage-illustration {
+            width: 100%;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            box-shadow: var(--shadow-sm);
+            object-fit: cover;
+            max-height: 350px;
+        }
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-weight: 600;
+            color: var(--accent-color);
+            margin-bottom: 20px;
+        }
+        .back-link:hover {
+            color: var(--accent-dark);
+        }
+        @media (max-width: 992px) {
+            .subpage-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            .subpage-sidebar {
+                position: static;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="main-header">
+        <!-- Top Contact & Socials Bar -->
+        <div class="top-bar">
+            <div class="top-bar-container container">
+                <div class="top-bar-contact">
+                    <span><i class="fa-solid fa-phone"></i> (11) 5094-0300 / (11) 3214-4109</span>
+                    <span class="separator">|</span>
+                    <span><i class="fa-brands fa-whatsapp"></i> (11) 3237-1201</span>
+                    <span class="separator">|</span>
+                    <span><i class="fa-solid fa-clock"></i> Seg-Sex: 7h30 às 17h30 | Sáb: 8h às 12h</span>
+                </div>
+                <div class="top-bar-socials">
+                    <a href="https://web.facebook.com/clinicaacor" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/clinicamedicaacor/" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="header-container">
+            <a href="../index.html" class="logo-link">
+                <img src="../assets/images/clinica-acor-branco.png" alt="Clínica Acor Logo" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                <span class="text-logo" style="display:none;">CLÍNICA <span>ACOR</span></span>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="../index.html" class="nav-item">Início</a></li>
+                    <li class="dropdown">
+                        <a href="../index.html#especialidades" class="nav-item dropdown-toggle active">Especialidades <i class="fa-solid fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="alergologista.html">Alergologista</a></li>
+                            <li><a href="cardiologista.html">Cardiologista</a></li>
+                            <li><a href="cirurgiao-vascular.html">Cirurgião Vascular</a></li>
+                            <li><a href="clinico-geral.html">Clínico Geral</a></li>
+                            <li><a href="dermatologista.html">Dermatologista</a></li>
+                            <li><a href="endocrinologista.html">Endocrinologista</a></li>
+                            <li><a href="ginecologista.html">Ginecologista</a></li>
+                            <li><a href="neurologista.html">Neurologista</a></li>
+                            <li><a href="otorrino.html">Otorrino</a></li>
+                            <li><a href="psiquiatria.html">Psiquiatra</a></li>
+                            <li><a href="urologista.html">Urologista</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="../index.html#estetica" class="nav-item dropdown-toggle">Exames &amp; Estética <i class="fa-solid fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="bioimpedancia.html">Bioimpedância</a></li>
+                            <li><a href="estetica-facial.html">Estética Facial</a></li>
+                            <li><a href="diu-hormonal.html">DIU – Hormonal</a></li>
+                            <li><a href="diu-nao-hormonal.html">DIU – Não Hormonal</a></li>
+                            <li><a href="doppler-de-membros-inferiores.html">Doppler</a></li>
+                            <li><a href="escleroterapia.html">Escleroterapia</a></li>
+                            <li><a href="exerese.html">Exérese</a></li>
+                            <li><a href="fraxx.html">Fraxx</a></li>
+                            <li><a href="fraxx-dermatologia.html">Fraxx Dermatologia</a></li>
+                            <li><a href="fraxx-ginecologia.html">Fraxx Ginecologia</a></li>
+                            <li><a href="holter.html">Holter</a></li>
+                            <li><a href="mapa.html">MAPA</a></li>
+                            <li><a href="mesoterapia-capilar.html">Mesoterapia Capilar</a></li>
+                            <li><a href="mesoterapia-corporal.html">Mesoterapia Corporal</a></li>
+                            <li><a href="papanicolau.html">Papanicolau</a></li>
+                            <li><a href="preenchimento-facial.html">Preenchimento Facial</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="../index.html#convenios" class="nav-item">Convênios</a></li>
+                    <li><a href="../index.html#localizacao" class="nav-item">Contato</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-cta">
+                <a href="javascript:void(0)" class="btn btn-primary trigger-schedule">Fale Conosco</a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Abrir Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Subpage Hero -->
+    <section class="subpage-hero">
+        <div class="container">
+            <h1>Preenchimento Facial &amp; Botox</h1>
+            <div class="breadcrumbs">
+                <a href="../index.html">Início</a> &gt; <span>Exames</span> &gt; <span>Preenchimento Facial &amp; Botox</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Subpage Content -->
+    <section class="subpage-content-wrapper">
+        <div class="container">
+            <a href="../index.html#especialidades" class="back-link"><i class="fa-solid fa-arrow-left"></i> Voltar para Início</a>
+            
+            <div class="subpage-grid">
+                <div class="article-body">
+                    <p>Se gostar desse conteúdo, continue a leitura sobre a especialidade de dermatologia clicando AQUI!.</p><p>Ainda sobre a dermatologia, escrevemos um conteúdo sobre o tratamento dermatológico Fraxx, que é um procedimento não cirúrgico para rejuvenescimento da pele clique AQUI!.</p><p>Conheça o antes e depois de cada procedimento do Botox, clique AQUI!.</p><p>Cada dia que passa é mais frequente a procura por tratamentos para a pele. Os cuidados com a pele, além de ser uma questão estética, também é uma questão de saúde.</p><p>Do contorno dos lábios ao poder do olhar, os preenchedores faciais podem ajudar a realçar as principais características do rosto das pessoas.</p><p>Existes diferentes tipos de preenchimento facial com ácido hialurônico e vamos esclarecer quais as diferenças entre eles e como deve ser feita essa escolha.</p><p>Atualmente, três apresentações de preenchimento facial existentes, são o Voluma, o Volbella e o Volift, todos com diferentes graus de densidade do produto.</p><p>A melhor forma de saber qual dessas três opções é a ideal para o seu caso é se consultando com um médico dermatologista para alinhar suas expectativas e realidades!</p><h2>Mesmo assim, vamos explicar melhor cada um deles:</h2><p>Voluma é um tipo de preenchedor facial com ácido hialurônico para volumizar o contorno da pele, a região média da face. É aplicado em camadas mais profundas da pele para repor o volume facial.</p><p>O ácido hialurônico é produzido naturalmente pelo organismo e tem como função reter a água, para promover melhor hidratação.</p><p>Mas com o passar do tempo, o organismo diminui sua capacidade de reposição, causando o aparecimento de rugas e vincos, e fazendo com que o rosto perca o volume.</p><p>Por ser um produto altamente maleável, o resultado fica bem natural e pode ser observado no dia da aplicação.</p><p>Para quem está tendo perda de volume em seu rosto e bochechas, o Voluma é indicado, pois repõe o volume facial, melhorando o contorno do rosto. O médico dermatologista deverá avaliar a pele antes de realizar o procedimento.</p><p>Isso pode variar de pessoa para pessoa, mas o procedimento dura, em média, de 18 a 20 meses.</p><p>Já o preenchedor facial Volbella é o mais indicado para preenchimento de olheiras, da região periorobital, 3º superior e linhas periorais, mas também é usado também para hidratar lábios.</p><p>Além disso, o Volbella elimina as rugas que podem surgir na superfície dos lábios ou na pele à volta da boca.</p><p>O preenchimento Volbella trata linhas finas e rugas superficiais e pode ser usado nos lábios e nas linhas finas do rosto para:</p><h2>- Rejuvenescimento da área dos olhos;</h2><h2>- Dá volume aos lábios e defina seus contornos;</h2><p>- Esmaece linhas de amargura e linhas de expressão.</p><p>Para clientes que estão percebendo que seus lábios estão perdendo a plenitude juvenil, o Volbella pode ser a melhor maneira de corrigir isso.</p><p>Isso pode variar de pessoa para pessoa, mas o Volbella tem a duração de um ano e confere aos lábios uma maior massa e volume.</p><p>O Volift também é um preenchedor facial que pode ser usado para preecher sulcos, o volume perdido com o passar do tempo e ressaltar os lábios.</p><p>Remodela lábios, preenche a região perioral e é bastante usado no arco de cupido. Pode ser usado para preencher sulcos, o volume perdido com o passar do tempo e ressaltar os lábios.</p><p>Ele também melhora o contorno facial e faz o refinamento, tem o objetivo de realçar.</p><h2>Quais os cuidados pós aplicação?</h2><p>O médico dermatologista indicará o melhor tratamento para recuperar o local tratado e as melhores maneiras de prolongar os resultados.</p><h2>Alguns resultados do preenchimento facial</h2><h2>Tratamento com Volbella e com Voluma</h2><h2>Tratamento com Volbella e com Volift</h2><p>Agora que você já sabe um pouco mais sobre os tratamentos faciais, agende uma consulta com o dermatologista, compartilhe seus objetivos e pergunte o que esperar do tratamento.</p><p>Para agendar a sua consulta entre em contato com a Clínica Acor através do botão baixo.</p><p>Se gostar desse conteúdo, continue a leitura sobre a especialidade de dermatologia clicando AQUI!.</p><p>Ainda sobre a dermatologia, escrevemos um conteúdo sobre o tratamento dermatológico Fraxx, que é um procedimento não cirúrgico para rejuvenescimento da pele clique AQUI!.</p><p>Conheça o antes e depois de cada procedimento do Botox, clique AQUI!.</p>
+                </div>
+                
+                <div class="subpage-sidebar">
+                    <img src="../assets/images/dermatologia_banner02.jpeg" alt="Preenchimento Facial &amp; Botox" class="subpage-illustration" onerror="this.src='../assets/images/especialistas.jpg'">
+                    <h3>Atendimento Especializado</h3>
+                    <p style="margin-bottom: 20px; font-size: 0.95rem; color: var(--text-muted);">Oferecemos consultas agendadas com hora marcada, médicos qualificados e acompanhamento humanizado na República, centro de São Paulo.</p>
+                    <a href="javascript:void(0)" class="btn btn-accent btn-block trigger-schedule"><i class="fa-solid fa-calendar-check"></i> Agendar Consulta</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container text-center">
+            <div class="footer-socials" style="margin-bottom: 20px;">
+                <a href="https://web.facebook.com/clinicaacor" target="_blank" aria-label="Facebook" style="margin: 0 10px; font-size: 1.5rem; color: rgba(255,255,255,0.75);"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://www.instagram.com/clinicamedicaacor/" target="_blank" aria-label="Instagram" style="margin: 0 10px; font-size: 1.5rem; color: rgba(255,255,255,0.75);"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+            <p>&copy; 2026 Clínica Acor. Todos os direitos reservados. | CNPJ: 20.110.331/0001-91</p>
+            <p class="footer-subtext">Rua Dom José de Barros, 79 - República - São Paulo/SP</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://api.whatsapp.com/send?phone=5511966062962&text=Vi%20no%20Site" class="floating-whatsapp" target="_blank" aria-label="Fale conosco pelo WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">Fale Conosco!</span>
+    </a>
+
+    <!-- Scripts -->
+    <script src="../js/schedule.js"></script>
+    <script>
+        // Navigation toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const navMenu = document.getElementById('navMenu');
+        
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        // Mobile dropdown toggles and navigation clicks
+        document.querySelectorAll('.nav-list a').forEach(link => {
+            link.addEventListener('click', (e) => {
+                const isMobile = window.innerWidth <= 768;
+                
+                if (isMobile && link.classList.contains('dropdown-toggle')) {
+                    e.preventDefault();
+                    link.parentElement.classList.toggle('active');
+                    return;
+                }
+                
+                if (isMobile) {
+                    menuToggle.classList.remove('active');
+                    navMenu.classList.remove('active');
+                    document.querySelectorAll('.dropdown.active').forEach(dropdown => {
+                        dropdown.classList.remove('active');
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

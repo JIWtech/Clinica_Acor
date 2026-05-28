@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dermatologia Clínica | Clínica Acor</title>
+    <meta name="description" content="Saiba mais sobre Dermatologia Clínica na Clínica Acor. Agende sua consulta ou exame com nossos especialistas no centro de São Paulo.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="../style.css">
+    
+    <style>
+        .subpage-hero {
+            background-color: var(--primary-color);
+            color: var(--bg-white);
+            padding: 120px 0 60px 0;
+            text-align: center;
+            border-bottom: 2px solid var(--accent-color);
+        }
+        .subpage-hero h1 {
+            color: var(--bg-white);
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+        }
+        .subpage-hero .breadcrumbs {
+            font-size: 0.9rem;
+            color: var(--accent-color);
+        }
+        .subpage-hero .breadcrumbs a {
+            color: var(--bg-white);
+            margin: 0 5px;
+        }
+        .subpage-content-wrapper {
+            padding: 80px 0;
+        }
+        .subpage-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 50px;
+            align-items: start;
+        }
+        .article-body p {
+            margin-bottom: 20px;
+            color: var(--text-color);
+            font-size: 1.05rem;
+            line-height: 1.8;
+        }
+        .article-body h2 {
+            font-size: 1.8rem;
+            margin: 30px 0 15px 0;
+            color: var(--primary-color);
+        }
+        .subpage-sidebar {
+            position: sticky;
+            top: 140px;
+            background-color: var(--bg-light);
+            border: 1px solid var(--border-color);
+            padding: 30px;
+            border-radius: 8px;
+            border-top: 4px solid var(--accent-color);
+        }
+        .subpage-sidebar h3 {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+        }
+        .subpage-illustration {
+            width: 100%;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            box-shadow: var(--shadow-sm);
+            object-fit: cover;
+            max-height: 350px;
+        }
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-weight: 600;
+            color: var(--accent-color);
+            margin-bottom: 20px;
+        }
+        .back-link:hover {
+            color: var(--accent-dark);
+        }
+        @media (max-width: 992px) {
+            .subpage-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            .subpage-sidebar {
+                position: static;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="main-header">
+        <!-- Top Contact & Socials Bar -->
+        <div class="top-bar">
+            <div class="top-bar-container container">
+                <div class="top-bar-contact">
+                    <span><i class="fa-solid fa-phone"></i> (11) 5094-0300 / (11) 3214-4109</span>
+                    <span class="separator">|</span>
+                    <span><i class="fa-brands fa-whatsapp"></i> (11) 3237-1201</span>
+                    <span class="separator">|</span>
+                    <span><i class="fa-solid fa-clock"></i> Seg-Sex: 7h30 às 17h30 | Sáb: 8h às 12h</span>
+                </div>
+                <div class="top-bar-socials">
+                    <a href="https://web.facebook.com/clinicaacor" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/clinicamedicaacor/" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="header-container">
+            <a href="../index.html" class="logo-link">
+                <img src="../assets/images/clinica-acor-branco.png" alt="Clínica Acor Logo" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                <span class="text-logo" style="display:none;">CLÍNICA <span>ACOR</span></span>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="../index.html" class="nav-item">Início</a></li>
+                    <li class="dropdown">
+                        <a href="../index.html#especialidades" class="nav-item dropdown-toggle active">Especialidades <i class="fa-solid fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="alergologista.html">Alergologista</a></li>
+                            <li><a href="cardiologista.html">Cardiologista</a></li>
+                            <li><a href="cirurgiao-vascular.html">Cirurgião Vascular</a></li>
+                            <li><a href="clinico-geral.html">Clínico Geral</a></li>
+                            <li><a href="dermatologista.html">Dermatologista</a></li>
+                            <li><a href="endocrinologista.html">Endocrinologista</a></li>
+                            <li><a href="ginecologista.html">Ginecologista</a></li>
+                            <li><a href="neurologista.html">Neurologista</a></li>
+                            <li><a href="otorrino.html">Otorrino</a></li>
+                            <li><a href="psiquiatria.html">Psiquiatra</a></li>
+                            <li><a href="urologista.html">Urologista</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="../index.html#estetica" class="nav-item dropdown-toggle">Exames &amp; Estética <i class="fa-solid fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="../exames/bioimpedancia.html">Bioimpedância</a></li>
+                            <li><a href="../exames/estetica-facial.html">Estética Facial</a></li>
+                            <li><a href="../exames/diu-hormonal.html">DIU – Hormonal</a></li>
+                            <li><a href="../exames/diu-nao-hormonal.html">DIU – Não Hormonal</a></li>
+                            <li><a href="../exames/doppler-de-membros-inferiores.html">Doppler</a></li>
+                            <li><a href="../exames/escleroterapia.html">Escleroterapia</a></li>
+                            <li><a href="../exames/exerese.html">Exérese</a></li>
+                            <li><a href="../exames/fraxx.html">Fraxx</a></li>
+                            <li><a href="../exames/fraxx-dermatologia.html">Fraxx Dermatologia</a></li>
+                            <li><a href="../exames/fraxx-ginecologia.html">Fraxx Ginecologia</a></li>
+                            <li><a href="../exames/holter.html">Holter</a></li>
+                            <li><a href="../exames/mapa.html">MAPA</a></li>
+                            <li><a href="../exames/mesoterapia-capilar.html">Mesoterapia Capilar</a></li>
+                            <li><a href="../exames/mesoterapia-corporal.html">Mesoterapia Corporal</a></li>
+                            <li><a href="../exames/papanicolau.html">Papanicolau</a></li>
+                            <li><a href="../exames/preenchimento-facial.html">Preenchimento Facial</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="../index.html#convenios" class="nav-item">Convênios</a></li>
+                    <li><a href="../index.html#localizacao" class="nav-item">Contato</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-cta">
+                <a href="javascript:void(0)" class="btn btn-primary trigger-schedule">Fale Conosco</a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Abrir Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Subpage Hero -->
+    <section class="subpage-hero">
+        <div class="container">
+            <h1>Dermatologia Clínica</h1>
+            <div class="breadcrumbs">
+                <a href="../index.html">Início</a> &gt; <span>Especialidades</span> &gt; <span>Dermatologia Clínica</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Subpage Content -->
+    <section class="subpage-content-wrapper">
+        <div class="container">
+            <a href="../index.html#especialidades" class="back-link"><i class="fa-solid fa-arrow-left"></i> Voltar para Início</a>
+            
+            <div class="subpage-grid">
+                <div class="article-body">
+                    <p>É a especialidade médica responsável por cuidar do maior órgão humano, a pele (inclui unhas, cabelos e as mucosas). Muita gente acredita que o médico dermatologista cuida apenas dos cuidados com a pele do rosto em uma rotina de beleza.</p><p>Escrevemos um conteúdo sobre o tratamento dermatológico Fraxx, que é um procedimento não cirúrgico para rejuvenescimento da pele clique AQUI!.</p><p>Conheça o antes e depois de cada procedimento de estética facial, clique AQUI!.</p><p>É a especialidade médica responsável por cuidar do maior órgão humano, a pele (inclui unhas, cabelos e as mucosas).</p><p>Muita gente acredita que o médico dermatologista cuida apenas dos cuidados com a pele do rosto em uma rotina de beleza.</p><p>A dermatologia é uma área bem ampla da medicina, pois além dos cuidados com beleza, o médico dermatologista cuida da prevenção, diagnóstico, e tratamento das doenças, realização de procedimentos minimamente invasivos e diversos tipos de cirurgia. A consulta com o médico dermatologista é indicada para pessoas de todas as idades, desde crianças até a melhor idade, que apresentam algum tipo de alteração nesses tecidos, sejam de origem estética, alérgica, infeccioso, autoimune, entre outras.</p><h2>Quando procurar por um médico dermatologista?</h2><p>A verdade é que na maioria dos casos, os pacientes só procuram um médico dermatologista quando tem um problema em fase avançada.o que dificulta a eficácia de tratamento.</p><p>É muito importante ficar atento a qualquer alteração na pele e seus anexos.</p><p>Mesmo que não haja nenhum problema aparente, a Clinica Acor recomenda uma consulta dermatológica pelo menos uma vez por ano como forma de prevenção e diagnóstico precoce do câncer de pele.</p><p>O protetor solar deve ser usado diariamente, mesmo em dias nublados, pois protege a pele da radiação ultravioleta. Essa radiação tem efeitos negativos como aparecimento de manchas na pele, envelhecimento e o aumento de chances de ter câncer de pele.</p><p>Você sabe que a desidratação nada mais é que a falta de água no corpo, por isso, a principal dica é a ingestão de pelo menos dois litros ao longo do dia. Além de hidratar, a água ajuda a eliminar as toxinas do organismo.</p><p>A dobradinha banho quente e prolongado danifica ainda mais a barreira cutânea, retirando dela os óleos produzidos naturalmente pelo organismo e que mantêm a pele hidratada.Quanto menos tempo em contato com a alta temperatura da água, melhor. Então, reduza o tempo no chuveiro.</p><p>É importante utilizar produtos hidratantes mesmo se sua pele for oleosa. O uso de hidratante torna-se indispensável, pois retêm a água necessária para prevenir os sinais da idade e ajudam na nutrição e proteção da pele, mantendo ela saudável e resistente.</p><p>Dica extra: é importante manter a água no organismo, para isso, o uso de hidratantes corporais que formam uma barreira é super recomendado.</p><p>Uma dica: Faça uma lista com todas as suas dúvidas e agende uma consulta com um dos nossos médicos dermatologistas.</p><p>Se você gostou deste conteúdo e necessita de uma consulta, pode estar clicando abaixo e fazer um agendamento.</p><p>Escrevemos um conteúdo sobre o tratamento dermatológico Fraxx, que é um procedimento não cirúrgico para rejuvenescimento da pele clique AQUI!.</p><p>Conheça o antes e depois de cada procedimento do Botox, clique AQUI!.</p>
+                </div>
+                
+                <div class="subpage-sidebar">
+                    <img src="../assets/images/Dermatologista-consulta.webp" alt="Dermatologia Clínica" class="subpage-illustration" onerror="this.src='../assets/images/especialistas.jpg'">
+                    <h3>Atendimento Especializado</h3>
+                    <p style="margin-bottom: 20px; font-size: 0.95rem; color: var(--text-muted);">Oferecemos consultas agendadas com hora marcada, médicos qualificados e acompanhamento humanizado na República, centro de São Paulo.</p>
+                    <a href="javascript:void(0)" class="btn btn-accent btn-block trigger-schedule"><i class="fa-solid fa-calendar-check"></i> Agendar Consulta</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container text-center">
+            <div class="footer-socials" style="margin-bottom: 20px;">
+                <a href="https://web.facebook.com/clinicaacor" target="_blank" aria-label="Facebook" style="margin: 0 10px; font-size: 1.5rem; color: rgba(255,255,255,0.75);"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://www.instagram.com/clinicamedicaacor/" target="_blank" aria-label="Instagram" style="margin: 0 10px; font-size: 1.5rem; color: rgba(255,255,255,0.75);"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+            <p>&copy; 2026 Clínica Acor. Todos os direitos reservados. | CNPJ: 20.110.331/0001-91</p>
+            <p class="footer-subtext">Rua Dom José de Barros, 79 - República - São Paulo/SP</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://api.whatsapp.com/send?phone=5511966062962&text=Vi%20no%20Site" class="floating-whatsapp" target="_blank" aria-label="Fale conosco pelo WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">Fale Conosco!</span>
+    </a>
+
+    <!-- Scripts -->
+    <script src="../js/schedule.js"></script>
+    <script>
+        // Navigation toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const navMenu = document.getElementById('navMenu');
+        
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        // Mobile dropdown toggles and navigation clicks
+        document.querySelectorAll('.nav-list a').forEach(link => {
+            link.addEventListener('click', (e) => {
+                const isMobile = window.innerWidth <= 768;
+                
+                if (isMobile && link.classList.contains('dropdown-toggle')) {
+                    e.preventDefault();
+                    link.parentElement.classList.toggle('active');
+                    return;
+                }
+                
+                if (isMobile) {
+                    menuToggle.classList.remove('active');
+                    navMenu.classList.remove('active');
+                    document.querySelectorAll('.dropdown.active').forEach(dropdown => {
+                        dropdown.classList.remove('active');
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
